@@ -30,7 +30,7 @@ I help companies turn raw data into reliable, decision-ready information: from e
 
 ## 🌐 Languages
 
-Portuguese (native) · English B2
+Portuguese (native) · English B2 ·
 
 ## 📫 Let's connect
 
